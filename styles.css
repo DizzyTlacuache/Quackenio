@@ -439,6 +439,10 @@ body {
   gap: 1.5rem;
 }
 
+.news-feed-grid.frens-feed {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .news-post-card,
 .news-card {
   background: var(--dark-card);

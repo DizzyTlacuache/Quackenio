@@ -403,16 +403,6 @@ window.QUACKENIO_NEWS = [
     imageAlt: "Barista y mascota de Quackenio con gorros navideños y un letrero de Feliz Navidad",
     excerpt:
       "¡En Quackenio les deseamos una muy feliz Navidad! Que esta temporada esté llena de café calientito, momentos en familia y muchos cuacks para compartir. ¡Felices fiestas de parte de todo el nido! #Quackenio #FelizNavidad #CuackNavideño"
-  },
-  {
-    id: "2026-11-30-aventuras-orko-elfo",
-    date: "2026-11-30",
-    title: "Las aventuras de Orko y Elfo en el mundo mágico corporativo",
-    category: "Noticias",
-    image: "news/301126_orcoyelfo.jpg",
-    imageAlt: "Orko y Elfo en el mundo mágico corporativo",
-    excerpt:
-      "¡Llega una nueva serie! Acompaña a Orko y Elfo en sus aventuras por el mundo mágico corporativo."
   }
 ];
     

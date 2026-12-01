@@ -551,6 +551,86 @@
 })();
 
 
+// ── Our frens stories renderer ─────────────────
+(function () {
+  const frensFeed = document.getElementById('frens-feed');
+  if (!frensFeed) return;
+
+  const dataUrl = new URL('our-frens/frens.json', window.location.href);
+
+  function escapeHtml(text) {
+    return String(text || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function formatDate(dateIso) {
+    const date = new Date(dateIso + 'T00:00:00');
+    if (Number.isNaN(date.getTime())) return 'Fecha por confirmar';
+
+    const monthNames = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    return String(date.getDate()).padStart(2, '0') + ' ' + monthNames[date.getMonth()] + ' ' + date.getFullYear();
+  }
+
+  function renderStory(story) {
+    const title = escapeHtml(story.title);
+    const category = escapeHtml(story.category || 'Frens');
+    const image = escapeHtml(story.image);
+    const imageAlt = escapeHtml(story.imageAlt);
+    const excerpt = escapeHtml(story.excerpt);
+
+    return `
+      <article class="news-post-card" aria-label="${title}">
+        <div class="news-media-wrap">
+          <img src="${image}" alt="${imageAlt}" class="news-media" data-gallery-item data-gallery-label="${title}" loading="lazy" />
+        </div>
+        <div class="news-content">
+          <p class="news-meta">${formatDate(story.date || '')} | ${category}</p>
+          <h3>${title}</h3>
+          <p>${excerpt}</p>
+        </div>
+      </article>
+    `;
+  }
+
+  fetch(dataUrl)
+    .then((response) => {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    })
+    .then((data) => {
+      if (!data || !Array.isArray(data.stories)) {
+        throw new Error('El archivo JSON debe contener un arreglo "stories".');
+      }
+
+      const invalidStory = data.stories.find((story) =>
+        !story
+        || typeof story.title !== 'string'
+        || typeof story.image !== 'string'
+        || typeof story.imageAlt !== 'string'
+        || typeof story.excerpt !== 'string'
+      );
+      if (invalidStory) {
+        throw new Error('Cada historia debe incluir title, image, imageAlt y excerpt.');
+      }
+
+      if (!data.stories.length) {
+        frensFeed.innerHTML = '<p class="news-empty">Aun no hay historias de frens publicadas.</p>';
+        return;
+      }
+
+      frensFeed.innerHTML = data.stories.map(renderStory).join('');
+    })
+    .catch((error) => {
+      console.error('No se pudieron cargar las historias de nuestros frens.', error);
+      frensFeed.innerHTML = '<p class="news-empty" role="alert">No se pudieron cargar las historias de nuestros frens. Intenta de nuevo más tarde.</p>';
+    });
+})();
+
+
 // ── Navbar scroll shadow ───────────────────────
 (function () {
   const navbar = document.querySelector('.navbar');
@@ -644,8 +724,8 @@
 // ── About gallery viewer (portraits + family) ───
 (function () {
   const modal = document.getElementById('gallery-modal');
-  const items = Array.from(document.querySelectorAll('[data-gallery-item]'));
-  if (!items.length || !modal) return;
+  let items = [];
+  if (!modal) return;
 
   const modalImage = document.getElementById('gallery-modal-image');
   const caption = document.getElementById('gallery-caption');
@@ -699,9 +779,13 @@
     renderModal();
   }
 
-  items.forEach((item, idx) => {
-    item.style.cursor = 'zoom-in';
-    item.addEventListener('click', () => openModal(idx));
+  document.addEventListener('click', (event) => {
+    const clickedElement = event.target instanceof Element ? event.target.closest('[data-gallery-item]') : null;
+    if (!clickedElement) return;
+
+    items = Array.from(document.querySelectorAll('[data-gallery-item]'));
+    const index = items.indexOf(clickedElement);
+    if (index >= 0) openModal(index);
   });
 
   prevBtn.addEventListener('click', prevImage);

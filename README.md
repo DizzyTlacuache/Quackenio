@@ -22,10 +22,12 @@ El proyecto ya incluye:
 - [about.html](about.html): historia, retratos, collage y secciones narrativas.
 - [menu.html](menu.html): menu por categorias.
 - [news.html](news.html): archivo completo de noticias.
+- [our-frens.html](our-frens.html): historias de los frens de Quackenio.
 - [contact.html](contact.html): formulario, horarios y datos de contacto.
 - [styles.css](styles.css): estilos globales, responsive, componentes y overrides tematicos.
 - [script.js](script.js): logica de UI e interacciones (nav, noticias, quack mode, galeria, audio, form, reveal).
 - [news/news-data.js](news/news-data.js): fuente unica de publicaciones.
+- [our-frens/frens.json](our-frens/frens.json): historias mostradas en la pagina Our frens.
 - [audio/](audio/): efectos de sonido.
 - [images/](images/): imagenes de branding y contenido.
 - [designs/](designs/): guias de diseno y seleccion de guias.
@@ -66,6 +68,8 @@ Opciones:
 1. Abrir [index.html](index.html) directamente en el navegador.
 2. Levantar un servidor local estatico (recomendado).
 
+La pagina [our-frens.html](our-frens.html) carga su contenido desde un archivo JSON, por lo que requiere abrirse desde un servidor HTTP local o publicado; no funcionara al abrirla directamente con `file://`.
+
 Ejemplo con Python:
 
 ```bash
@@ -98,6 +102,10 @@ Recomendaciones:
 
 - Usar rutas relativas correctas en `image` (por ejemplo `news/archivo.jpeg`).
 - Mantener fechas validas para orden correcto.
+
+## Como agregar historias de frens
+
+Editar [our-frens/frens.json](our-frens/frens.json) y agregar un objeto al arreglo `stories`. Cada historia debe incluir `title`, `date`, `category`, `image`, `imageAlt` y `excerpt`. Las rutas de imagen se resuelven desde la raiz del sitio.
 
 ## Notas tecnicas
 

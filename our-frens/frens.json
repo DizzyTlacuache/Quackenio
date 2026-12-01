@@ -1,0 +1,22 @@
+{
+  "stories": [
+    {
+      "id": "2026-11-30-aventuras-orko-elfo",
+      "date": "2026-11-30",
+      "title": "Ep. 1. La navaja de Ockham",
+      "category": "Orko y Elfo",
+      "image": "our-frens/301126_ep1_ockham.jpg",
+      "imageAlt": "Orko y Elfo en el mundo mágico corporativo",
+      "excerpt": "¡Llega una nueva serie! Acompaña a Orko y Elfo en sus aventuras por el mundo mágico corporativo. En este primer episodio, descubre cómo la navaja de Ockham puede ayudarte a resolver problemas de manera sencilla y efectiva."
+    },
+    {
+      "id": "2026-12-01-rata",
+      "date": "2026-12-01",
+      "title": "Ep. 2. La navaja de Hitchens",
+      "category": "Orko y Elfo",
+      "image": "our-frens/011226_ep2_rata.jpg",
+      "imageAlt": "Orko y Elfo en el mundo mágico corporativo",
+      "excerpt": "En este segundo episodio, descubre cómo la navaja de Hitchens puede ayudarte a resolver problemas de manera sencilla y efectiva. Una rata nunca esta de más en el mundo mágico corporativo, y nuestros amigos Orko y Elfo te mostrarán cómo enfrentarte a ella."
+    }
+  ]
+}
