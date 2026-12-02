@@ -403,6 +403,16 @@ window.QUACKENIO_NEWS = [
     imageAlt: "Barista y mascota de Quackenio con gorros navideños y un letrero de Feliz Navidad",
     excerpt:
       "¡En Quackenio les deseamos una muy feliz Navidad! Que esta temporada esté llena de café calientito, momentos en familia y muchos cuacks para compartir. ¡Felices fiestas de parte de todo el nido! #Quackenio #FelizNavidad #CuackNavideño"
+  },
+  {
+    id: "2026-12-02-reto-acme-rockets",
+    date: "2026-12-02",
+    title: "Último Reto Quackenio del año: Acme Rockets",
+    category: "Noticias",
+    image: "news/021226_cohetes.jpg",
+    imageAlt: "Cohetes de Acme Rockets para el último Reto Quackenio del año",
+    excerpt:
+      "¡El último Reto Quackenio del año despega con Acme Rockets! Prepárate para alzar el vuelo, demostrar de qué plumas estás hecho y llegar a la meta a toda velocidad. Que no te gane el pánico: ¡con buen café y mucho cuac, hasta los patos llegan a la luna! #RetoQuackenio #AcmeRockets #CuacAlEspacio"
   }
 ];
     
