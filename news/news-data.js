@@ -413,6 +413,16 @@ window.QUACKENIO_NEWS = [
     imageAlt: "Cohetes de Acme Rockets para el último Reto Quackenio del año",
     excerpt:
       "¡El último Reto Quackenio del año despega con Acme Rockets! Prepárate para alzar el vuelo, demostrar de qué plumas estás hecho y llegar a la meta a toda velocidad. Que no te gane el pánico: ¡con buen café y mucho cuac, hasta los patos llegan a la luna! #RetoQuackenio #AcmeRockets #CuacAlEspacio"
+  },
+  {
+    id: "2026-12-04-reto-acme-rockets-record",
+    date: "2026-12-04",
+    title: "¡Despegue exitoso! Récord del Reto Quackenio",
+    category: "Noticias",
+    image: "news/041226_cohetes2.jpeg",
+    imageAlt: "Quackencio sostiene un cohete tras el lanzamiento de Acme Rockets",
+    excerpt:
+      "¡Los cohetes Acme sí despegaron! En el Reto Quackenio alcanzaron un récord de 24 Raules (o 46 metros) de altura. ¿Por qué el pato lanzó un cohete? ¡Para llegar a nuevas alturas sin perder las plumas! Fue un vuelo de alto cuac-libre: el récord quedó por las nubes y nadie se hizo el ganso. #RetoQuackenio #AcmeRockets #24Raules"
   }
 ];
     
