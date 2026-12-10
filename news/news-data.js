@@ -423,6 +423,16 @@ window.QUACKENIO_NEWS = [
     imageAlt: "Quackencio sostiene un cohete tras el lanzamiento de Acme Rockets",
     excerpt:
       "¡Los cohetes Acme sí despegaron! En el Reto Quackenio alcanzaron un récord de 24 Raules (o 46 metros) de altura. ¿Por qué el pato lanzó un cohete? ¡Para llegar a nuevas alturas sin perder las plumas! Fue un vuelo de alto cuac-libre: el récord quedó por las nubes y nadie se hizo el ganso. #RetoQuackenio #AcmeRockets #24Raules"
+  },
+  {
+    id: "2026-12-10-inteligencia-emplumada",
+    date: "2026-12-10",
+    title: "Inteligencia artificial con patas de pato",
+    category: "Noticias",
+    image: "news/101260_ia.jpeg",
+    imageAlt: "Quackencio en el estanque de la inteligencia artificial, con voces que lo ayudan y lo confunden",
+    excerpt:
+      "La inteligencia artificial puede sugerir opciones hasta que se nos enciendan las plumas, pero en Quackenio seguimos remando con criterio propio. ¡Feed it to avian intelligence, revise con paciencia y no dejes que el cuac automático tome las riendas! Al final, la mejor forma de resolver los problemas es con café, criterio propio y un poco de pato-ciencia."
   }
 ];
     
