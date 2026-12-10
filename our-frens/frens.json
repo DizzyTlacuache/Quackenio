@@ -17,6 +17,24 @@
       "image": "our-frens/011226_ep2_rata.jpg",
       "imageAlt": "Orko y Elfo en el mundo mágico corporativo",
       "excerpt": "En este segundo episodio, descubre cómo la navaja de Hitchens puede ayudarte a resolver problemas de manera sencilla y efectiva. Una rata nunca esta de más en el mundo mágico corporativo, y nuestros amigos Orko y Elfo te mostrarán cómo enfrentarte a ella."
+    },
+    {
+      "id": "2026-12-02-asistente-ia",
+      "date": "2026-12-02",
+      "title": "Ep. 3. La navaja de Hanlen",
+      "category": "Orko y Elfo",
+      "image": "our-frens/ep3_ia.jpeg",
+      "imageAlt": "Orko hablando con Elfo sobre el uso de un asistente de IA en el mundo mágico corporativo",
+      "excerpt": "Orko descubre los secretos de trabajar con un asistente de IA, pero hasta el hechizo corporativo más conveniente puede acabar cobrando su cuota. Elfo y una peculiar rata comprobarán que ningún aparato reemplaza la confianza."
+    },
+    {
+      "id": "2026-12-03-intereses",
+      "date": "2026-12-03",
+      "title": "Ep. 4. La navaja de Feynman invertida",
+      "category": "Orko y Elfo",
+      "image": "our-frens/ep4_interes.jpeg",
+      "imageAlt": "Orko y Elfo discuten rumores y intereses dentro de la empresa",
+      "excerpt": "Los rumores de una conspiración llegan a la oficina de Elfo. Al investigar qué le interesa realmente a su colega, Orko descubrirá que separar los hechos de las sospechas no siempre resulta tan sencillo."
     }
   ]
 }
