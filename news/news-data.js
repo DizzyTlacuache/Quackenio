@@ -433,6 +433,16 @@ window.QUACKENIO_NEWS = [
     imageAlt: "Quackencio en el estanque de la inteligencia artificial, con voces que lo ayudan y lo confunden",
     excerpt:
       "La inteligencia artificial puede sugerir opciones hasta que se nos enciendan las plumas, pero en Quackenio seguimos remando con criterio propio. ¡Feed it to avian intelligence, revise con paciencia y no dejes que el cuac automático tome las riendas! Al final, la mejor forma de resolver los problemas es con café, criterio propio y un poco de pato-ciencia."
+  },
+  {
+    id: "2026-12-16-vacaciones-navidad",
+    date: "2026-12-16",
+    title: "Quackenio cierra temporalmente por vacaciones",
+    category: "Avisos",
+    image: "news/161226_vacaciones.jpeg",
+    imageAlt: "Anuncio de cierre temporal de Quackenio por vacaciones de Navidad",
+    excerpt:
+      "¡Aviso importante! Quackenio cerrará temporalmente por las vacaciones de Navidad. Gracias por acompañarnos durante este año; estén pendientes de nuestras redes para conocer la fecha de regreso. ¡Felices fiestas y mucho cuack!"
   }
 ];
     
