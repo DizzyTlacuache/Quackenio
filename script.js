@@ -34,7 +34,7 @@
   //window.quackenioPlayQuack = playQuack;
 
   const rickRollUrl = 'https://youtu.be/dQw4w9WgXcQ';
-  const rickRollChance = 0.1;
+  const rickRollChance = 0.02;
 
   function maybeRickRoll() {
     if (Math.random() < rickRollChance) {
